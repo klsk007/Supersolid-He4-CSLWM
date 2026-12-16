@@ -1,0 +1,321 @@
+{
+  "schema": 2,
+  "torch_version": "2.12.1+cpu",
+  "threads": 1,
+  "units": "Å, fs, eV, amu, K, bar. Mean density in Å^-3, |psi|² and density samples in Å^-2, twists in radians, currents in rigid-response units, momenta in amu Å/fs.",
+  "scope": "A mesoscopic mean-field ⁴He functional coupled to classical mobile excluded-volume ³He impurities. Many-body PIMC predicts zero bulk superfluid fraction in defect-free hcp ⁴He (Phys. Rev. Lett. 96, 105301). This finite periodic slab omits ³He fermionic quantum exchange. Its clean pressure is the model proxy (mu N - E)/V. High imposed loadings, one crystal and a short bath sweep cannot establish dilute isotope thermodynamics or an equilibrium melting temperature.",
+  "model": {
+    "shape": [
+      80,
+      128
+    ],
+    "dx": [
+      0.3269873305575228,
+      0.353974168723093
+    ],
+    "slab_thickness": 1.0,
+    "c4": 0.18,
+    "c6": 0.0
+  },
+  "coupling": {
+    "impurity_strength": 0.003,
+    "impurity_width": 0.8,
+    "pair_depth": 0.0001,
+    "pair_distance": 2.1
+  },
+  "he3_mass_amu": 3.016029,
+  "tilt_deg": 13.897886248013984,
+  "mean_density": 0.05459,
+  "he4_number": 64.70167849315867,
+  "pressure_bar": 113.74917022471718,
+  "relax_steps": 500,
+  "binding": {
+    "y_samples": 64,
+    "relax_steps": 100,
+    "dt_fs": 120.0,
+    "radius_a": 5.441398092702654,
+    "core_half_width": 0.4,
+    "x_a": 3.923847966690274,
+    "y_min_a": 11.327173399138976,
+    "y_gb_a": 11.327173399138976,
+    "y_bulk_a": 5.663586699569488,
+    "delta_bind_k": -0.62216884463164,
+    "screened_energy_k": [
+      3.2684672332664766,
+      2.076018414939458,
+      3.5590857194753247
+    ],
+    "reference": "Core minimum minus grain-interior minimum on one line at x chosen for low frozen insertion cost on the first mirror plane. Relax at fixed number inside the disk, holding the far field at the clean solution. Screened controls locally relax the best frozen grid site per region (core, flank, interior). Neither comparison establishes the global minimum or an equilibrium binding free energy."
+  },
+  "blockade": {
+    "counts": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      12
+    ],
+    "twist": 0.05,
+    "f_s_bulk": 0.08132336432754805,
+    "core_half_width": 0.4,
+    "relax_steps": 160,
+    "dt_fs": 120.0,
+    "f_s_parallel": [
+      0.08719193548389959,
+      0.08660271639706313,
+      0.08596243862173672,
+      0.08534588880122915,
+      0.08467405943327455,
+      0.08397831256879708
+    ],
+    "j_gb": [
+      0.1283901555004003,
+      0.11838818421830584,
+      0.1081249786508854,
+      0.09658118287124406,
+      0.08781093475278919,
+      0.06951982589180576
+    ],
+    "j_bulk": [
+      0.08185967427558735,
+      0.08194055853863941,
+      0.0820148737879022,
+      0.08201938150529017,
+      0.08211149091539674,
+      0.0822412489211916
+    ],
+    "current_ratio": [
+      1.5684176199891078,
+      1.4448056777948297,
+      1.318358166721152,
+      1.1775409799330743,
+      1.0694110382585167,
+      0.8453157850073963
+    ],
+    "blockade_fraction": [
+      0.0,
+      0.1004024780714718,
+      0.20950531729212923,
+      0.314564931307422,
+      0.42904413758363424,
+      0.5475988668254308
+    ],
+    "response": "Odd current from ± twists with equal initial x registry on both interfaces. Spatial mean estimates a finite-iteration response. Blockade is relative to the excess over a single grain. Sites can move off the planes and extended descent can rearrange the crystal. No stationary-state convergence is assumed.",
+    "loaded_residual_ev": [
+      7.707348107816322e-08,
+      7.707679302474669e-08
+    ]
+  },
+  "longer": {
+    "counts": [
+      0,
+      12
+    ],
+    "twist": 0.05,
+    "f_s_bulk": 0.08132336432754805,
+    "core_half_width": 0.4,
+    "relax_steps": 320,
+    "dt_fs": 120.0,
+    "f_s_parallel": [
+      0.08719193548389959,
+      0.0838161799700186
+    ],
+    "j_gb": [
+      0.1283901555004003,
+      0.07919860627919034
+    ],
+    "j_bulk": [
+      0.08185967427558735,
+      0.08248140325008696
+    ],
+    "current_ratio": [
+      1.5684176199891078,
+      0.9601995499404509
+    ],
+    "blockade_fraction": [
+      0.0,
+      0.5752261366427193
+    ],
+    "response": "Odd current from ± twists with equal initial x registry on both interfaces. Spatial mean estimates a finite-iteration response. Blockade is relative to the excess over a single grain. Sites can move off the planes and extended descent can rearrange the crystal. No stationary-state convergence is assumed.",
+    "loaded_residual_ev": [
+      2.252486723009965e-05,
+      2.261763612208945e-05
+    ]
+  },
+  "capture": {
+    "steps": 1350,
+    "dt_fs": 4.0,
+    "stride": 15,
+    "offset_a": 0.85,
+    "twist": 0.05,
+    "relax_steps": 120,
+    "core_half_width": 0.4,
+    "max_norm_drift": 7.771561172376096e-16,
+    "max_energy_drift": 7.2719425665557225e-06,
+    "protocol": "Sudden release from rest into clean counter-twisted fields. Current is odd in twist. The saved particle path and relative drifts refer to the positive twist."
+  },
+  "thermal": {
+    "temperatures_k": [
+      0.05,
+      0.25,
+      0.6,
+      1.2
+    ],
+    "count": 8,
+    "steps": 320,
+    "dt_fs": 20.0,
+    "substeps": 4,
+    "sample_count": 8,
+    "seed": 17,
+    "gamma0": 0.01,
+    "drag_per_fs": 0.0003,
+    "occupancy_half_width": 0.9,
+    "core_half_width": 0.4,
+    "relax_steps": 120,
+    "twist": 0.05,
+    "phase_steps": 800,
+    "mean_density": [
+      0.05459029188701461,
+      0.05461111778610946,
+      0.0551178350482582,
+      0.06401183461753869
+    ],
+    "bragg_peak": [
+      0.09304073706044466,
+      0.09391321613222037,
+      0.09206268818773894,
+      0.058987344925212
+    ],
+    "occupancy": [
+      0.828125,
+      0.765625,
+      0.734375,
+      0.546875
+    ],
+    "j_gb": [
+      0.0911991322653747,
+      0.09537780067634666,
+      0.10315292035152603,
+      0.3057140182201836
+    ],
+    "f_s_parallel": [
+      0.08247145254638286,
+      0.08207362050845754,
+      0.08520774663372335,
+      0.2596679535862705
+    ],
+    "protocol": "One trajectory per temperature, paired Maxwell velocities and SPGPE/Langevin noise. Averages over the second half. The grand-canonical field exchanges particles with the bath. The phase-only fixed-density lattice response can rise as density rises and order falls. It does not measure superfluid recovery."
+  },
+  "surrogate": {
+    "steps": 48,
+    "epochs": 12,
+    "repeats": 8,
+    "dt_fs": 1.5,
+    "macro_factor": 6,
+    "seed": 47,
+    "evaluation_seed": 20261216,
+    "device": "cpu",
+    "field_dtype": "torch.complex128",
+    "particle_dtype": "torch.float64",
+    "scale": 2,
+    "training_trajectories": 4,
+    "training_steps": 4,
+    "equivariance_error": 1.2412670766236366e-15,
+    "latent_norm_drift": 2.220446049250313e-16,
+    "speedup": 2.984508246959051,
+    "oracle": {
+      "timings_ms": [
+        1016.6524000233039,
+        997.655000013765,
+        1069.843600038439,
+        949.7106000198983,
+        1205.369699979201,
+        1219.5079999510199,
+        1304.9263000139035,
+        1249.2178999818861
+      ],
+      "rollout_ms": 1137.60665000882,
+      "bragg_mae": 0.0,
+      "norm_drift": 4.440892098500626e-16,
+      "position_rmse_a": 0.0,
+      "force_rmse_ev_a": 0.0,
+      "force_relative_rmse": 0.0,
+      "field_relative_rmse": 0.0
+    },
+    "cslwm": {
+      "timings_ms": [
+        350.54940002737567,
+        368.4650000068359,
+        385.9653000254184,
+        371.9445000169799,
+        376.375799998641,
+        501.0084999958053,
+        453.0611000373028,
+        518.8547000288963
+      ],
+      "rollout_ms": 381.1705500120297,
+      "bragg_mae": 0.0002819067224882284,
+      "norm_drift": 2.220446049250313e-16,
+      "position_rmse_a": 0.00042130767343872167,
+      "force_rmse_ev_a": 1.2179357561138007e-05,
+      "force_relative_rmse": 0.0534783455480094,
+      "field_relative_rmse": 0.0219096807467434
+    },
+    "baseline": {
+      "timings_ms": [
+        186.34359998395666,
+        179.91589999292046,
+        195.02460001967847,
+        271.1284999968484,
+        194.77439997717738,
+        329.7494000289589,
+        271.7475999961607,
+        209.42820003256202
+      ],
+      "rollout_ms": 202.22640002612025,
+      "bragg_mae": 0.012500016443963344,
+      "norm_drift": 0.7607084415973562,
+      "position_rmse_a": 0.04510839799957657,
+      "force_rmse_ev_a": 0.0003139353014756845,
+      "force_relative_rmse": 1.3784586295097212,
+      "field_relative_rmse": 0.27269472767964864
+    },
+    "macro_oracle": {
+      "timings_ms": [
+        163.32589997909963,
+        162.16820001136512,
+        189.4937000470236,
+        160.6189000303857,
+        166.32279998157173,
+        236.43829999491572,
+        168.88599999947473,
+        178.36299998452887
+      ],
+      "rollout_ms": 167.60439999052323,
+      "bragg_mae": 1.8001234303081387e-06,
+      "norm_drift": 4.440892098500626e-16,
+      "position_rmse_a": 2.5436585974193312e-06,
+      "force_rmse_ev_a": 8.00007304108967e-09,
+      "force_relative_rmse": 3.512752362783348e-05,
+      "field_relative_rmse": 0.0003157426592465525
+    },
+    "protocol": "Four training starts and one fresh independent draw of positions, momenta and weak field noise on the same crystal. Training and evaluation overlap in elapsed time up to 36 fs. The original fifth draw had been examined during development. Fine oracle, CS-LWM, unconstrained CNN and macro-step oracle at common output times. One latent or macro step per six fine steps. All Fourier carriers retained. Warmed median inference times rotate solver order, include encoding and all frame decodes, exclude fitting. Force errors use interval impulses per Cartesian component."
+  },
+  "fixed": {
+    "protocol": "M=12 fields at zero, negative and positive twist, with sites frozen at the 160-step positive-twist coordinates. Start at the prepared modulus, then initialize both twists from the same zero-twist solution. Each solve has two passes, the second using analytically referenced energies. The residual is ||Hψ−μψ||/||ψ||. Mobile-run residuals use negative then positive twist. Current masks track the original planes even when the density rearranges. Stationarity is field-only.",
+    "steps_per_pass": 2400,
+    "tolerance_ev": 1e-11,
+    "residual_ev": [
+      9.951077453407102e-12,
+      9.562682098816385e-12,
+      9.780405447879019e-12
+    ],
+    "relative_density_change": 0.8949725556830477,
+    "force_max_ev_a": 0.0001253669983501703,
+    "j_gb": 0.04347529167289133,
+    "j_bulk": 0.0839675703401045,
+    "f_s_parallel": 0.0836275581526931
+  },
+  "sha256": "7ba0a0bdbc904457c5cdd7aa48450afb5c090686ef3d47a9d3257f6970a052e9"
+}

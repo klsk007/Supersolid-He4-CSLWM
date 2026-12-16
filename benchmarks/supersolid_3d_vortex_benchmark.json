@@ -1,0 +1,247 @@
+{
+  "schema": 2,
+  "torch_version": "2.12.1+cpu",
+  "threads": 1,
+  "rho0": 0.021836,
+  "units": "Å, fs, eV per atom, bulk density Å⁻³, vortex density Å⁻², CPU times ms",
+  "scope": "Finite periodic, single-order-parameter mean-field model of ⁴He. The seeded BCC branch is a local solution. Many-body PIMC finds an insulating ideal hcp crystal (Phys. Rev. Lett. 96, 105301). Peaks are coherent density powers |FFT(rho)_k / FFT(rho)_0|² at k ≠ 0 and may include vortex scattering.",
+  "reconnection": {
+    "shape": [
+      24,
+      24,
+      24
+    ],
+    "dx": [
+      0.5553603672697958,
+      0.5553603672697958,
+      0.5553603672697958
+    ],
+    "c4": 0.85,
+    "c6": 0.0,
+    "rho_sf": 0.021836,
+    "rho_ss": 0.03995988,
+    "rows": [
+      "fluid",
+      "supersolid"
+    ],
+    "first_loop_fs": [
+      1590.0,
+      1920.0
+    ],
+    "event": "First sampled graph with only contractible loops and no unresolved junctions",
+    "scope": "Grid-scale topology at different densities. Interstitial cores and loop timing do not isolate pinning or determine a continuum reconnection time. Separation is between interpolated crossings and uses zero when fewer than two components exist.",
+    "initial_bragg": [
+      0.011420566396868406,
+      0.13518294015873256
+    ],
+    "final_bragg": [
+      0.02158774116018573,
+      0.09224875094642031
+    ],
+    "final_components": [
+      2,
+      6
+    ],
+    "max_norm_drift": [
+      5.551115123125783e-16,
+      6.661338147750939e-16
+    ],
+    "max_energy_drift": [
+      3.5986333329907083e-06,
+      3.308475640118047e-07
+    ],
+    "ss_core_ratio_until_sf_event": 0.21191834214052588,
+    "ss_final_cell_peak_std": 0.01280547605408541,
+    "f_s": 0.4984695316185063,
+    "settings": {
+      "steps": 1360,
+      "dt_fs": 1.5,
+      "stride": 20,
+      "offset_frac": 0.18,
+      "core_radius": 1.0,
+      "relax_steps": 40
+    }
+  },
+  "mesh_control": {
+    "shape": [
+      36,
+      36,
+      36
+    ],
+    "dx": [
+      0.3702402448465305,
+      0.3702402448465305,
+      0.3702402448465305
+    ],
+    "settings": {
+      "steps": 1360,
+      "dt_fs": 1.5,
+      "stride": 20,
+      "offset_frac": 0.16666666666666666,
+      "core_radius": 1.0,
+      "relax_steps": 40
+    },
+    "first_loop_fs": [
+      1770.0,
+      1950.0
+    ],
+    "f_s": 0.5054617340068803,
+    "scope": "Same physical cell, densities, functional and nominal fixed-phase relaxation count. Graph resolution and preparation both change with mesh. Summary traces only."
+  },
+  "melting": {
+    "shape": [
+      96,
+      96
+    ],
+    "dx": [
+      0.11336246026463863,
+      0.1308996938995747
+    ],
+    "c4": 1.0,
+    "c6": 0.0,
+    "rho_ss": 0.028386800000000004,
+    "slab_thickness": 1.0,
+    "vortex_counts": [
+      0,
+      2,
+      4,
+      8,
+      12,
+      16
+    ],
+    "densities": [
+      0.0,
+      0.014624453162628804,
+      0.029248906325257607,
+      0.058497812650515214,
+      0.08774671897577282,
+      0.11699562530103043
+    ],
+    "bragg": [
+      0.2240821957850066,
+      0.22278873972915877,
+      0.20445473325166816,
+      0.16180384052297533,
+      0.1209538127154628,
+      0.061095974514541164
+    ],
+    "h6_order": [
+      0.9999999999998876,
+      0.9799917044901477,
+      0.9233615753252018,
+      0.6256052492434239,
+      0.3607196572171806,
+      0.17105767004701658
+    ],
+    "density_contrast": [
+      0.9603621890726419,
+      0.9996908225306205,
+      0.9995460326188749,
+      0.9996557074720884,
+      0.9995751329614359,
+      0.999727948746188
+    ],
+    "energy_per_atom_ev": [
+      0.0,
+      0.00016097867578556606,
+      0.00020958791640526234,
+      0.00045903702370115224,
+      0.0007703745002216009,
+      0.0008402261985774303
+    ],
+    "kinetic_per_atom_ev": [
+      0.0,
+      0.00016345820756420688,
+      0.00018241654606100614,
+      0.0003696004576142204,
+      0.0005701962999398886,
+      0.0006650793852841085
+    ],
+    "bragg_half_count": 16,
+    "h6_half_count": 12,
+    "placement_seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "both_monotone": 2,
+    "scope": "Half-order counts and values are for seed 0 only. The finite-cell fixed-phase response depends on placement. Neither monotonicity nor a universal melting threshold follows. h6 weights the sixth angular moment by six times the weakest sector fraction.",
+    "lattice_a": 3.6275987284684357,
+    "seed": 0,
+    "core_radius": 1.0,
+    "relax_steps": 120,
+    "dt_fs": 1.0
+  },
+  "cslwm": {
+    "shape": [
+      24,
+      24,
+      24
+    ],
+    "dx": [
+      0.5553603672697958,
+      0.5553603672697958,
+      0.5553603672697958
+    ],
+    "c4": 0.18,
+    "c6": 0.0,
+    "rho_ss": 0.03995988,
+    "rows": [
+      "oracle",
+      "cslwm",
+      "dissipative"
+    ],
+    "coarse_shape": [
+      12,
+      12,
+      12
+    ],
+    "bragg_mae": [
+      0.0,
+      0.00049386195519753,
+      0.0016675312933105643
+    ],
+    "relative_rmse": [
+      0.0,
+      0.06609432104224847,
+      0.11481318843076074
+    ],
+    "max_norm_drift": [
+      2.220446049250313e-16,
+      4.551914400963142e-15,
+      0.01740998045032849
+    ],
+    "max_latent_norm_drift": 5.218048215738236e-15,
+    "median_ms": [
+      223.23090001009405,
+      31.569650018354878,
+      167.14065000996925
+    ],
+    "macro_oracle_median_ms": 64.86859999131411,
+    "macro_oracle_relative_rmse": 0.0002444603933761668,
+    "scope": "One held-out acoustic perturbation and phase on the training vortex geometry, using c4=0.18 instead of the release study's 0.85. All eight subbands retained. Single-thread CPU float64/complex128, rotating order after a full warm-up per solver. Includes encoding and decoded frames, excludes preparation, training and diagnostics. Speedup is relative to the fine step at equal physical time, without matching errors. The direct oracle at the macro step provides a separate cost and fidelity control.",
+    "equivariance_error": 2.8812707309937362e-15,
+    "step_error": 4.965068306494546e-16,
+    "fold_error": 3.67843194384993e-16,
+    "speedup": 7.071060334223078,
+    "settings": {
+      "dt_fs": 2.0,
+      "macro_factor": 4,
+      "steps": 32,
+      "epochs": 12,
+      "repeats": 8,
+      "seed": 47,
+      "evaluation_seed": 1047,
+      "scale": 2,
+      "channels": 8,
+      "training_steps": 4,
+      "training_trajectories": 4
+    }
+  },
+  "sha256": "8eafe316cd09f5f760eea700de7bbedc50e5f54d11824a0b2a22a7bceb9bb000"
+}

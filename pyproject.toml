@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "supersolid-he4-cslwm"
+version = "0.1.0"
+description = "High-pressure ultra-low-temperature supersolid He-4, quantum vortices, He-3 grain-boundary blockade, rapid-quench superglass, and U(1)-equivariant Complex-Symplectic Latent World Model (CS-LWM)"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "matplotlib>=3.8",
+    "numpy>=1.24",
+    "scipy>=1.8",
+    "torch>=2.2",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.4", "ruff>=0.6"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["pxd_md_world*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
