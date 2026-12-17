@@ -1,6 +1,18 @@
 # Supersolid-He4-CSLWM
 
+[![arXiv](https://img.shields.io/badge/arXiv-2612.24987-b31b1b.svg)](https://arxiv.org/abs/2612.24987)
+
+> **Paper**: Xin Chen, *Don't Open the Box: Evolving Matter in Latent Space with Self-Consistent Electro-Atomic World Models*, [arXiv:2612.24987](https://arxiv.org/abs/2612.24987) (2026).
+
 High-pressure, ultra-low-temperature **supersolid $^4\mathrm{He}$** simulations built on a bounded-below nonlocal roton-calibrated density functional (`SupersolidOTGPE`) and a **$U(1)$-equivariant Complex-Symplectic Latent World Model (`CS-LWM`)**.
+
+### Animated Demonstrations
+
+#### 1. High-Pressure Supersolid $^4\mathrm{He}$: 3D Vortex Pinning & $^3\mathrm{He}$ Grain-Boundary Capture
+![High-pressure supersolid 4He 3D vortex reconnection delay and 3He grain-boundary capture](docs/assets/supersolid_3d_vortex_and_he3_gb.gif)
+
+#### 2. Rapid-Quench Amorphous Superglass $^4\mathrm{He}$ (`U(1) CS-LWM` vs. Dissipative CNN)
+![Rapid-quench amorphous superglass 4He U(1) CS-LWM vs unconstrained CNN](docs/assets/superglass_quench_cslwm.gif)
 
 All five studies, benchmark archives, 16 publication-grade 600 dpi figures, and unit tests have undergone a full independent scientific & numerical audit ([SUPERSOLID_AUDIT.md](./SUPERSOLID_AUDIT.md)).
 
